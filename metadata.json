@@ -1,0 +1,6 @@
+{
+  "name": "Rue des Tilleuls",
+  "description": "A cinematic urban-sketch pen and wash animated film capturing four times of day at one corner café on cold-press paper with live synthesized jazz waltz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
